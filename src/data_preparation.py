@@ -1,4 +1,3 @@
-"""Friend's suggested file: load and prepare the dataset."""
 
 from typing import Tuple
 
